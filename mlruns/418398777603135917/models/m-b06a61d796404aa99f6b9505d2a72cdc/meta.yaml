@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/PAOLO/Desktop/TP2_Deep_Learning/mlruns/418398777603135917/models/m-b06a61d796404aa99f6b9505d2a72cdc/artifacts
+creation_timestamp: 1762242823224
+experiment_id: '418398777603135917'
+last_updated_timestamp: 1762242834559
+model_id: m-b06a61d796404aa99f6b9505d2a72cdc
+model_type: null
+name: model_Adam
+source_run_id: 54feb15c4e5c470c822eb3d686826e28
+status: 2
+status_message: null

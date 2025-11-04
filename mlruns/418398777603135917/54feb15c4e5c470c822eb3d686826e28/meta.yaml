@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/PAOLO/Desktop/TP2_Deep_Learning/mlruns/418398777603135917/54feb15c4e5c470c822eb3d686826e28/artifacts
+end_time: 1762242834572
+entry_point_name: ''
+experiment_id: '418398777603135917'
+lifecycle_stage: active
+run_id: 54feb15c4e5c470c822eb3d686826e28
+run_name: Optimizer_Adam
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762242791924
+status: 3
+tags: []
+user_id: PAOLO

@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/PAOLO/Desktop/TP2_Deep_Learning/mlruns/418398777603135917/models/m-fabde4b167f641388a0d3392fd16e6d4/artifacts
+creation_timestamp: 1762245697848
+experiment_id: '418398777603135917'
+last_updated_timestamp: 1762245712144
+model_id: m-fabde4b167f641388a0d3392fd16e6d4
+model_type: null
+name: model_SGD_with_momentum
+source_run_id: d5fff0746cb64ff09d89da97a02715f2
+status: 2
+status_message: null

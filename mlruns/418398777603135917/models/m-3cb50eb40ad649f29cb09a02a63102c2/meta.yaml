@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/PAOLO/Desktop/TP2_Deep_Learning/mlruns/418398777603135917/models/m-3cb50eb40ad649f29cb09a02a63102c2/artifacts
+creation_timestamp: 1762247613064
+experiment_id: '418398777603135917'
+last_updated_timestamp: 1762247625383
+model_id: m-3cb50eb40ad649f29cb09a02a63102c2
+model_type: null
+name: model_RMSprop
+source_run_id: 492b8a01a09542e98cb76c080dc1e4be
+status: 2
+status_message: null

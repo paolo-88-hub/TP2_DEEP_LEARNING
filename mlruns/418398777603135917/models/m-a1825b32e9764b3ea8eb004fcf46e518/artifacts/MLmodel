@@ -1,0 +1,20 @@
+artifact_path: file:///C:/Users/PAOLO/Desktop/TP2_Deep_Learning/mlruns/418398777603135917/models/m-a1825b32e9764b3ea8eb004fcf46e518/artifacts
+flavors:
+  keras:
+    data: data
+    keras_backend: tensorflow
+    keras_version: 3.11.3
+    save_exported_model: false
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.keras
+    python_version: 3.11.0
+mlflow_version: 3.5.1
+model_id: m-a1825b32e9764b3ea8eb004fcf46e518
+model_size_bytes: 3277985
+model_uuid: m-a1825b32e9764b3ea8eb004fcf46e518
+prompts: null
+run_id: adc447d621624caaa39f1dcc6f63fc54
+utc_time_created: '2025-11-04 08:42:24.373871'
